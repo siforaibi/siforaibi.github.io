@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sif-Eddine Oraibi | Polymath & Researcher</title>
+    <style>
+        :root {
+            --primary-color: #ff8c00; /* Orange matching your shirt/brand */
+            --bg-color: #0a0a0a;
+            --text-color: #ffffff;
+            --card-bg: #1a1a1a;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #000;
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 2px solid var(--primary-color);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+            font-size: 1.1rem;
+        }
+
+        nav a:hover {
+            color: var(--primary-color);
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: radial-gradient(circle at center, #222 0%, #0a0a0a 100%);
+        }
+
+        .hero img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 4px solid var(--primary-color);
+            object-fit: cover;
+            margin-bottom: 20px;
+            box-shadow: 0 0 20px rgba(255, 140, 0, 0.4);
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #ccc;
+            max-width: 700px;
+            margin: 0 auto 30px auto;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: var(--primary-color);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: transform 0.2s, background-color 0.2s;
+            margin: 5px;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            background-color: #e07b00;
+        }
+
+        .section {
+            padding: 80px 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 50px;
+            border-bottom: 2px solid var(--primary-color);
+            display: inline-block;
+            padding-bottom: 10px;
+            left: 50%;
+            position: relative;
+            transform: translateX(-50%);
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+            transition: transform 0.3s, border 0.3s;
+            border: 1px solid #333;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary-color);
+        }
+
+        .card-content {
+            padding: 25px;
+        }
+
+        .card h3 {
+            color: var(--primary-color);
+            margin-top: 0;
+            font-size: 1.4rem;
+        }
+
+        .card p {
+            color: #bbb;
+            font-size: 0.95rem;
+        }
+
+        .card-footer {
+            padding: 20px;
+            border-top: 1px solid #333;
+            text-align: center;
+        }
+
+        .card-link {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+        
+        .card-link:hover {
+            color: var(--primary-color);
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background-color: #000;
+            color: #666;
+            margin-top: 50px;
+            border-top: 1px solid #333;
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            nav a { display: block; margin: 10px 0; }
+            h2 { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#research">Research</a>
+            <a href="#books">Books</a>
+            <a href="#contact">Connect</a>
+        </nav>
+    </header>
+
+    <section id="about" class="hero">
+        <img src="profile.jpg" alt="Sif-Eddine Oraibi">
+        
+        <h1>Sif-Eddine Oraibi</h1>
+        <p>Polymath & Independent Researcher. Architect of the <strong>Algebraic Unification Theory</strong> and the <strong>Phantom Protocol</strong>. Breaking the boundaries of Physics, Mathematics, and Cryptography on a mission to reverse-engineer reality.</p>
+        
+        <div>
+            <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name:%22ORAIBI,%20Sif-Eddine%22" class="btn" target="_blank">View Research</a>
+            <a href="https://amzn.asia/d/bIOVn9A" class="btn" target="_blank">Get The Book</a>
+        </div>
+    </section>
+
+    <section id="research" class="section">
+        <h2>Scientific Breakthroughs</h2>
+        <div class="projects-grid">
+            
+            <div class="card">
+                <div class="card-content">
+                    <h3>P=NP & RSA Break</h3>
+                    <p>The definitive algebraic proof demonstrating the solution to SAT in Polynomial Time ($O(N^3)$). Includes the practical breaking of RSA-512 encryption using the Algebraic Detector on standard hardware.</p>
+                </div>
+                <div class="card-footer">
+                    <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name:%22ORAIBI,%20Sif-Eddine%22" class="card-link" target="_blank">Read Paper &rarr;</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-content">
+                    <h3>SEMT Theory</h3>
+                    <p>Self-Energy Membrane Theory: A unified physical framework addressing 25 fundamental questions about matter, energy, and the wave-particle duality, bridging the gap between quantum mechanics and general relativity.</p>
+                </div>
+                <div class="card-footer">
+                    <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name:%22ORAIBI,%20Sif-Eddine%22" class="card-link" target="_blank">Explore Theory &rarr;</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-content">
+                    <h3>The Phantom Protocol</h3>
+                    <p>A Gen-V Active Defense architecture. Designed to secure digital infrastructure in the post-quantum era using "Integrality Gaps" and "Medusa Trap" mechanisms to neutralize algebraic attacks.</p>
+                </div>
+                <div class="card-footer">
+                    <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name:%22ORAIBI,%20Sif-Eddine%22" class="card-link" target="_blank">View Architecture &rarr;</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="books" class="section">
+        <h2>Publications</h2>
+        <div class="projects-grid">
+            <div class="card" style="border-color: var(--primary-color);">
+                <div class="card-content">
+                    <h3>📘 ENGINEERING GENIUS</h3>
+                    <p><strong>The Reverse Engineering of Greatness.</strong><br><br>
+                    This isn't just a book; it's a manual for decoding the systems of the world. Learn the methodology behind the scientific breakthroughs and how to engineer your own path to dominance.</p>
+                </div>
+                <div class="card-footer" style="background-color: #222;">
+                    <a href="https://amzn.asia/d/bIOVn9A" class="card-link" style="color: var(--primary-color); font-size: 1rem;" target="_blank">Buy on Amazon &rarr;</a>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="card-content">
+                    <h3>Medical Series (Upcoming)</h3>
+                    <p>A comprehensive 14-volume encyclopedia redefining medical science and addressing incurable diseases. <br><em>(Coming Soon)</em></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Connect & Follow</h2>
+        <div class="projects-grid">
+            
+            <div class="card">
+                <div class="card-content">
+                    <h3>Twitter / X</h3>
+                    <p>Follow for real-time updates on the official disclosure and scientific announcements.</p>
+                </div>
+                <div class="card-footer">
+                    <a href="https://x.com/SIF_ORAIBI?s=20" class="card-link" target="_blank">@SIF_ORAIBI &rarr;</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-content">
+                    <h3>Instagram</h3>
+                    <p>Visual documentation of the journey, the code execution proofs, and the library.</p>
+                </div>
+                <div class="card-footer">
+                    <a href="https://www.instagram.com/sif_oraibi?igsh=MW1iMG55ZWY2dWtiNg==" class="card-link" target="_blank">@sif_oraibi &rarr;</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-content">
+                    <h3>Official Contact</h3>
+                    <p>For secure inquiries, research collaboration, and press.</p>
+                </div>
+                <div class="card-footer">
+                    <a href="mailto:contact@siforaibi.com" class="card-link">Send Email &rarr;</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Sif-Eddine Oraibi. All Rights Reserved.</p>
+        <p>Architected by The Phantom Protocol.</p>
+    </footer>
+
+</body>
+</html>
